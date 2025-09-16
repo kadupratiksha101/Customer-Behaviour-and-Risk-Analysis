@@ -25,7 +25,7 @@ The goal of this project is to transform raw data into actionable insights using
 
 👉 (Add screenshot of your dashboard here for maximum engagement)
 
-![Dashboard Preview](dashboard-screenshot.png)
+![Dashboard Preview](https://github.com/kadupratiksha101/Customer-Behaviour-and-Risk-Analysis/blob/main/Dashboard.png)
 
 📈 Key Insights from Dashboard
 
@@ -73,3 +73,4 @@ Contributions are welcome! Feel free to fork this repo and enhance the dashboard
 🔗 LinkedIn
 
  | GitHub
+
